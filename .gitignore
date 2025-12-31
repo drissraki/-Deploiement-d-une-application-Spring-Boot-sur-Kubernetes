@@ -1,0 +1,14 @@
+# Ignore Maven target directory
+target/
+# Ignore IDE files
+*.iml
+.idea/
+*.classpath
+*.project
+*.settings/
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Snyk Security Extension - AI Rules (auto-generated)
+.cursor/rules/snyk_rules.mdc
